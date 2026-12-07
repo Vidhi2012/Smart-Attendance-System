@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project data
+data/attendance/*.csv
+data/encodings/*.pkl
+
+# Python cache
+.pytest_cache/
+
+# Build files
+build/
+dist/
+*.spec
+# biometric cache (regenerated automatically)
+face_encodings.json
+# Student photographs - private data
+src/student_images/
+
+# Private project records
+src/attendance.json
+src/users.json
+src/sessions.json
+
+# Student personal information
+src/students.csv
+src/students.json
+src/work.csv
+
+# Error logs
+error_log.txt
